@@ -3,7 +3,7 @@
 <div align="center">
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Paper](https://img.shields.io/badge/Paper-Github-b31b1b.svg)](https://github.com/fQwQf/PersonaForge/blob/main/paper/personaforge.pdf)
+[![Paper](https://img.shields.io/badge/Paper-ACLAnthology-b31b1b.svg)](https://aclanthology.org/2026.findings-acl.386/)
 [![Conference](https://img.shields.io/badge/ACL_2026-Findings-success.svg)](https://2026.aclweb.org/)
 
 **Psychology-Grounded Dual-Process Architecture for Personality-Consistent Role-Playing Agents**
